@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Replace nkdsi.netlify.app with the production domain when it is known. -->
+  <url><loc>https://nkdsi.netlify.app/</loc></url>
+  <url><loc>https://nkdsi.netlify.app/success.html</loc></url>
+</urlset>
